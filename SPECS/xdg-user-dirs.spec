@@ -3,7 +3,7 @@
 
 Name:		xdg-user-dirs
 Version:	0.18
-Release:	6%{?dist}.1
+Release:	7%{?dist}
 Summary:	Handles user special directories
 
 License:	GPL-2.0-or-later AND MIT
@@ -68,9 +68,9 @@ autoreconf -fiv
 
 
 %changelog
-* Mon Feb 17 2025 Neal Gompa <ngompa@centosproject.org> - 0.18-6.1
+* Mon Feb 17 2025 Neal Gompa <ngompa@centosproject.org> - 0.18-7
 - Backport patches to install systemd units to fix initialization races
-  Resolves: RHEL-79951
+  Resolves: RHEL-79119
 - Fix minor spec formatting inconsistencies
 
 * Tue Oct 29 2024 Troy Dawson <tdawson@redhat.com> - 0.18-6
